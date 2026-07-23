@@ -1,0 +1,117 @@
+/* just some basic styling, nothing fancy */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 10px;
+  border-bottom: 2px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+  color: blue;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.card:hover {
+  background-color: #eee;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: darkblue;
+}
+
+.tag {
+  background-color: #ddd;
+  padding: 2px 6px;
+  margin-right: 5px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #999;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.loading {
+  color: gray;
+  font-style: italic;
+}
+
+.comment {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.bookmark-btn {
+  background-color: orange;
+}
+
+.remove-btn {
+  background-color: red;
+}
